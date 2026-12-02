@@ -16,7 +16,7 @@ METHOD = """Heat the oven to 175°C (350°F); grease a 9x13-inch pan. Mash 4 ver
 
 VARIATIONS = """Variations: scatter a cinnamon-brown-sugar streusel over the top before baking; once cool, drizzle salted caramel and flaky salt."""
 
-TIPS = """Tips: 1) Weigh the mashed banana - exactly 454 g; extra banana turns the middle gummy. 2) Keep the door shut for the first 50 min, middle rack, so the rise sets evenly. 3) Roast the bananas in their skins 10 min at 175°C until black - the flavour deepens like syrup."""
+TIPS = """Tips: 1) Weigh the mashed banana - exactly 454 g; extra banana turns the middle gummy. 2) Keep the door shut for the first 50 min, middle rack, so the rise sets evenly. 3) Roast the bananas in their skins 10 min at 175°C until black and syrupy - flavour deepens like caramel."""
 
 
 def build():
